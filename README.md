@@ -1,23 +1,38 @@
-# silvia-Nur-Jannah-# Portofolio Pribadi — Silvia Nur Jannah
+# Portofolio Pribadi — Silvia Nur Jannah (X RPL)
 
-Website portofolio pribadi modern bertema **Soft Pinky Feminine Modern** untuk **Silvia Nur Jannah**, pelajar jurusan **Rekayasa Perangkat Lunak (RPL)**.
+Website portofolio pribadi multi-halaman untuk **Project Sumatif Akhir Semester Ganjil** mata pelajaran **Pemrograman Perangkat Lunak dan Gim (PPLG)**, kelas **X RPL — SMK Krian 1 Sidoarjo**.
 
-## Fitur Utama
+## Tautan Penting
 
-- **Navigasi Sticky & Responsif**: Scroll-spy aktif di desktop dan menu drawer hamburger di perangkat seluler.
-- **Hero & Profil**: Sapaan ramah, jam WIB live, rotator fokus belajar, ringkasan profil, serta foto profil berbingkai estetik.
-- **About & Skills**: Profil singkat, nilai yang dibawa, dan kartu keahlian (`HTML & CSS`, `JavaScript`, `Python`, `UI/UX Interface`).
-- **Proyek Karya (4 Proyek)**: Filter kategori (`Semua`, `Python`, `Desain`), pencarian langsung, pengalih tampilan Grid/Daftar, dan modal pratinjau penuh:
-  - *Desain Kemasan Makanan – Tugas KKD* (Adobe Illustrator)
-  - *Desain Logo Bara Api – Tugas KKD* (Adobe Illustrator)
-  - *Proyek Python – Sistem Pemesanan Makanan (Tugas PT)* (Google Colab)
-  - *Latihan Python – Logika Percabangan (if / elif / else)* (Google Colab)
-- **Sertifikat & Piagam**: Dokumentasi 2 piagam penghargaan resmi lengkap dengan modal pratinjau penuh.
-- **Kontak & Media Sosial**: Formulir kontak dengan penghitung karakter, simpan draf otomatis di `localStorage`, salin email resmi (`silvianrjnnh123@gmail.com`), serta tautan aktif Instagram, TikTok, dan Email.
+- **Repositori GitHub**: https://github.com/silvianrjnnh123-lab/silvia-Nur-Jannah-
+- **Website Publik (GitHub Pages)**: *(Aktifkan GitHub Pages di Settings → Pages, lalu isi `https://silvianrjnnh123-lab.github.io/silvia-Nur-Jannah-/`)*
+- **Profil LinkedIn**: *(Isi setelah akun LinkedIn publik selesai dibuat & ditautkan di `script.js`)*
 
-## Teknologi
+## Daftar Halaman (5 Halaman)
 
-- HTML5 semantik
-- CSS3 (Custom Properties, Grid, Flexbox, Glassmorphism)
-- JavaScript murni (Vanilla JS)
-- 
+1. `index.html` — **Beranda**: Sapaan, peran & sekolah (`X RPL · SMK Krian 1 Sidoarjo`), jam WIB langsung, foto profil, ringkasan statistik, navigasi ringkas 5 halaman, dan cuplikan proyek pilihan.
+2. `tentang.html` — **Tentang Saya**: Profil singkat, nilai kerja, ringkasan pendidikan, dan **5 keahlian inti** (`HTML & CSS`, `JavaScript`, `Python`, `UI/UX Interface`, `Desain Grafis / Adobe Illustrator`).
+3. `proyek.html` — **Proyek**: Galeri 4 proyek karya (2 proyek Desain KKD di Adobe Illustrator + 2 proyek Python di Google Colab) dengan filter kategori, pencarian, mode grid/daftar, dan modal pratinjau penuh.
+4. `sertifikat.html` — **Sertifikat & Pencapaian**: 2 piagam penghargaan resmi + 3 slot terstruktur untuk sertifikat online terverifikasi.
+5. `kontak.html` — **Kontak**: Alamat email (`silvianrjnnh123@gmail.com`) dengan salin cepat, tautan media sosial (Instagram, TikTok, Email, GitHub, slot LinkedIn), dan formulir kontak dengan validasi per kolom serta simpan draf `localStorage`.
+
+## Fitur Teknis
+
+- **HTML Semantik & Aksesibilitas**: `<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`, `skip-link`, urutan heading konsisten, seluruh gambar memakai `alt`, navigasi papan ketik penuh, dan kontras teks `>= 4,5:1`.
+- **Pengalih Mode Terang / Gelap**: Tersimpan otomatis di `localStorage` (`silvia_theme_mode`) dan tetap sinkron di seluruh 5 halaman.
+- **Tata Letak Responsif (360 px – 1440 px)**: CSS Custom Properties, Flexbox, CSS Grid, serta animasi scroll reveal yang menghormati `prefers-reduced-motion`.
+- **SEO & Metadata**: Favicon SVG (`favicon.svg`), meta deskripsi unik per halaman, dan tag Open Graph (`og:*`).
+
+## Dokumen Pendukung SAS
+
+- [Dokumen Perancangan (Moodboard, Sitemap, Wireframe, Style Guide)](docs/dokumen-perancangan.md)
+- [Laporan Pengujian (12 Kasus Uji, Responsif, Lighthouse, Uji Coba 3 Orang)](docs/laporan-pengujian.md)
+- [Catatan Keputusan Desain & Panduan Demo 7 Menit](docs/catatan-keputusan-desain.md)
+
+## Sumber & Lisensi Aset
+
+| Aset | Sumber | Lisensi / Kepemilikan |
+| --- | --- | --- |
+| Font `Playfair Display`, `Plus Jakarta Sans`, `Poppins` | Google Fonts | SIL Open Font License (OFL) |
+| Favicon (`favicon.svg`) & seluruh ikon antarmuka | Dibuat khusus (SVG inline) | Karya orisinal untuk proyek ini |
+| Foto profil, 4 gambar proyek, & 2 foto piagam | Dokumentasi pribadi siswa | Milik Silvia Nur Jannah |
