@@ -8,18 +8,19 @@ Website portofolio pribadi multi-halaman untuk **Project Sumatif Akhir Semester 
 - **Website Publik (GitHub Pages)**: *(Aktifkan GitHub Pages di Settings → Pages, lalu isi `https://silvianrjnnh123-lab.github.io/silvia-Nur-Jannah-/`)*
 - **Profil LinkedIn**: *(Isi setelah akun LinkedIn publik selesai dibuat & ditautkan di `script.js`)*
 
-## Daftar Halaman (5 Halaman)
+## Daftar Halaman (6 Halaman)
 
-1. `index.html` — **Beranda**: Sapaan, peran & sekolah (`X RPL · SMK Krian 1 Sidoarjo`), jam WIB langsung, foto profil, ringkasan statistik, navigasi ringkas 5 halaman, dan cuplikan proyek pilihan.
-2. `tentang.html` — **Tentang Saya**: Profil singkat, nilai kerja, ringkasan pendidikan, dan **5 keahlian inti** (`HTML & CSS`, `JavaScript`, `Python`, `UI/UX Interface`, `Desain Grafis / Adobe Illustrator`).
-3. `proyek.html` — **Proyek**: Galeri 4 proyek karya (2 proyek Desain KKD di Adobe Illustrator + 2 proyek Python di Google Colab) dengan filter kategori, pencarian, mode grid/daftar, dan modal pratinjau penuh.
-4. `sertifikat.html` — **Sertifikat & Pencapaian**: 2 piagam penghargaan resmi + 3 slot terstruktur untuk sertifikat online terverifikasi.
-5. `kontak.html` — **Kontak**: Alamat email (`silvianrjnnh123@gmail.com`) dengan salin cepat, tautan media sosial (Instagram, TikTok, Email, GitHub, slot LinkedIn), dan formulir kontak dengan validasi per kolom serta simpan draf `localStorage`.
+1. `index.html` — **Beranda**: Sapaan, peran & sekolah (`X RPL · SMK Krian 1 Sidoarjo`), jam WIB langsung, foto profil, ringkasan statistik, navigasi ringkas halaman, dan cuplikan proyek pilihan.
+2. `tentang.html` — **Tentang Saya**: Profil singkat, biodata, nilai kerja, dan **5 keahlian inti** (`HTML & CSS`, `JavaScript`, `Python`, `UI/UX Interface`, `Desain Grafis / Adobe Illustrator`).
+3. `pendidikan.html` — **Pendidikan**: **Riwayat Pendidikan** lengkap mulai dari `SDN Cangkring Turi`, `SMPN 1 Wonoayu`, hingga `SMK Krian 1 Sidoarjo` (kelas `XRPL 1`, jurusan Rekayasa Perangkat Lunak).
+4. `proyek.html` — **Proyek**: Galeri 4 proyek karya (2 proyek Desain KKD di Adobe Illustrator + 2 proyek Python di Google Colab) dengan filter kategori, pencarian, mode grid/daftar, dan modal pratinjau penuh.
+5. `sertifikat.html` — **Sertifikat & Pencapaian**: 2 piagam penghargaan resmi + 3 slot terstruktur untuk sertifikat online terverifikasi.
+6. `kontak.html` — **Kontak**: Alamat email (`silvianrjnnh123@gmail.com`) dengan salin cepat, tautan media sosial (Instagram, TikTok, Email, GitHub, slot LinkedIn), dan formulir kontak dengan validasi per kolom serta simpan draf `localStorage`.
 
 ## Fitur Teknis
 
 - **HTML Semantik & Aksesibilitas**: `<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`, `skip-link`, urutan heading konsisten, seluruh gambar memakai `alt`, navigasi papan ketik penuh, dan kontras teks `>= 4,5:1`.
-- **Pengalih Mode Terang / Gelap**: Tersimpan otomatis di `localStorage` (`silvia_theme_mode`) dan tetap sinkron di seluruh 5 halaman.
+- **Pengalih Mode Terang / Gelap**: Tersimpan otomatis di `localStorage` (`silvia_theme_mode`) dan tetap sinkron di seluruh 6 halaman.
 - **Tata Letak Responsif (360 px – 1440 px)**: CSS Custom Properties, Flexbox, CSS Grid, serta animasi scroll reveal yang menghormati `prefers-reduced-motion`.
 - **SEO & Metadata**: Favicon SVG (`favicon.svg`), meta deskripsi unik per halaman, dan tag Open Graph (`og:*`).
 

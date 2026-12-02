@@ -489,17 +489,17 @@ code {
 .desktop-nav {
   display: flex;
   align-items: center;
-  gap: 0.3rem;
-  padding: 0.3rem;
+  gap: 0.2rem;
+  padding: 0.25rem;
   border-radius: var(--radius-pill);
   background: var(--surface-soft);
   border: 1px solid var(--border-pastel);
 }
 
 .nav-link {
-  padding: 0.45rem 0.92rem;
+  padding: 0.42rem 0.78rem;
   border-radius: var(--radius-pill);
-  font-size: 0.87rem;
+  font-size: 0.85rem;
   font-weight: 600;
   color: var(--text-body);
   white-space: nowrap;
@@ -870,7 +870,7 @@ code {
 /* Ringkasan Navigasi Halaman di Beranda */
 .overview-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   gap: 1.2rem;
 }
 
@@ -2185,7 +2185,19 @@ code {
   }
 }
 
-@media (max-width: 860px) {
+@media (max-width: 1160px) {
+  .desktop-nav {
+    gap: 0.12rem;
+    padding: 0.22rem;
+  }
+
+  .nav-link {
+    padding: 0.38rem 0.66rem;
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 1020px) {
   .desktop-nav,
   .header-cta {
     display: none;
