@@ -747,10 +747,31 @@ code {
 }
 
 .hero-description {
-  margin: 0 0 1.8rem;
+  margin: 0 0 1rem;
   max-width: 58ch;
   font-size: 1.02rem;
   color: var(--text-body);
+}
+
+.hero-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48rem;
+  margin: 0 0 1.6rem;
+  padding: 0.42rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background: var(--surface-soft);
+  border: 1px solid var(--border-pastel);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-heading);
+}
+
+.hero-location svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  color: var(--berry-text);
 }
 
 .hero-actions {
@@ -1002,6 +1023,10 @@ code {
   border: 1px solid var(--border-pastel);
 }
 
+.fact-box-wide {
+  grid-column: 1 / -1;
+}
+
 .fact-label {
   display: block;
   font-size: 0.74rem;
@@ -1022,6 +1047,28 @@ code {
   border-radius: var(--radius-sm);
   background: var(--surface-pill);
   border: 1px dashed var(--border-strong);
+}
+
+.about-cv-box {
+  margin-top: 1.15rem;
+  padding: 1rem 1.05rem;
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  border: 1px solid var(--border-pastel);
+  display: grid;
+  gap: 0.75rem;
+}
+
+.cv-note {
+  margin: 0.15rem 0 0;
+  font-size: 0.86rem;
+  color: var(--text-body);
+}
+
+.cv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
 }
 
 .tag-group {
@@ -1514,7 +1561,17 @@ code {
   transition: transform 0.35s ease;
 }
 
-.cert-card:hover .cert-thumb img {
+.cert-thumb-contain {
+  background: #ffffff;
+}
+
+.cert-thumb-contain img {
+  object-fit: contain;
+  padding: 0.35rem;
+}
+
+.cert-card:hover .cert-thumb img,
+.online-cert-card:hover .cert-thumb img {
   transform: scale(1.03);
 }
 
@@ -1570,6 +1627,10 @@ code {
   margin-top: auto;
   padding-top: 0.9rem;
   border-top: 1px solid var(--border-pastel);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
 }
 
 /* Sertifikat Online (Checklist Ketentuan SAS) */
@@ -1637,7 +1698,7 @@ code {
 }
 
 .email-copy-box {
-  margin: 1.1rem 0;
+  margin: 1.1rem 0 0.85rem;
   padding: 0.95rem 1rem;
   border-radius: var(--radius-sm);
   background: var(--surface-soft);
@@ -1647,6 +1708,34 @@ code {
   justify-content: space-between;
   gap: 0.8rem;
   flex-wrap: wrap;
+}
+
+.location-info-box {
+  margin: 0 0 1.1rem;
+  padding: 0.95rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  border: 1px solid var(--border-pastel);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.location-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--surface-pill);
+  border: 1px solid var(--border-pastel);
+  color: var(--berry-text);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.location-icon svg {
+  width: 18px;
+  height: 18px;
 }
 
 .email-caption {

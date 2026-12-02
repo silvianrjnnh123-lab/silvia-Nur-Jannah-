@@ -35,6 +35,11 @@ const PORTFOLIO_CONFIG = {
       handle: "Tautan profil LinkedIn siap diisi",
       url: "", // Tempel URL profil publik LinkedIn Anda di sini, misal: "https://www.linkedin.com/in/silvia-nur-jannah"
     },
+    cv: {
+      label: "Curriculum Vitae (CV)",
+      handle: "CV-Silvia-Nur-Jannah.pdf",
+      url: "CV-Silvia-Nur-Jannah.pdf",
+    },
   },
 
   focusPhrases: [
@@ -160,37 +165,55 @@ const PORTFOLIO_CONFIG = {
     },
   ],
 
-  /* 3 Slot Sertifikat Online Terverifikasi (Ketentuan SAS PPLG — Isi dengan sertifikat asli Anda) */
+  /* 3 Sertifikat Online Terverifikasi (SoloLearn) */
   onlineCertificates: [
     {
       id: "online-1",
-      slot: "Sertifikat Online 01 · Wajib Pemrograman / Web",
-      title: "Belum Diisi — Sertifikat Pemrograman / Web",
-      issuer: "Contoh: freeCodeCamp / Dicoding / SoloLearn / Microsoft Learn",
-      date: "Menunggu penyelesaian kursus",
-      credentialId: "ID / Tautan verifikasi menyusul",
-      verifyUrl: "",
-      note: "Gunakan slot ini untuk sertifikat kursus HTML, CSS, JavaScript, atau Python atas nama Silvia Nur Jannah.",
+      type: "Sertifikat Online",
+      slot: "Sertifikat Online 01 · SoloLearn",
+      title: "Sertifikat Introduction to CSS",
+      issuer: "SoloLearn",
+      date: "2 Desember 2026",
+      credentialId: "CC-DTHQ4JD7",
+      image: "sertifikat-css.jpg",
+      imageAlt:
+        "Sertifikat Introduction to CSS dari SoloLearn atas nama Silvia Nur Jannah dengan ID CC-DTHQ4JD7",
+      verifyUrl: "https://www.sololearn.com/en/certificates/CC-DTHQ4JD7",
+      topics: ["CSS", "Warna & Tipografi", "Tata Letak", "SoloLearn"],
+      summary:
+        "Sertifikat ini saya peroleh setelah menyelesaikan kursus Introduction to CSS di SoloLearn. Melalui kursus ini, saya belajar dasar-dasar CSS untuk mengatur tampilan website, seperti warna, ukuran teks, jenis huruf, dan tata letak. Kursus ini membantu saya memahami cara membuat tampilan website menjadi lebih menarik dan rapi.",
     },
     {
       id: "online-2",
-      slot: "Sertifikat Online 02 · Kompetensi TI / RPL",
-      title: "Belum Diisi — Sertifikat Bidang TI / RPL",
-      issuer: "Contoh: Dicoding / Cisco Networking Academy / Coursera",
-      date: "Menunggu penyelesaian kursus",
-      credentialId: "ID / Tautan verifikasi menyusul",
-      verifyUrl: "",
-      note: "Tambahkan juga ke bagian Licenses & Certifications di profil LinkedIn setelah selesai.",
+      type: "Sertifikat Online",
+      slot: "Sertifikat Online 02 · SoloLearn",
+      title: "Sertifikat Introduction to HTML",
+      issuer: "SoloLearn",
+      date: "2 Desember 2026",
+      credentialId: "CC-7KV8JGHJ",
+      image: "sertifikat-html.jpg",
+      imageAlt:
+        "Sertifikat Introduction to HTML dari SoloLearn atas nama Silvia Nur Jannah dengan ID CC-7KV8JGHJ",
+      verifyUrl: "https://www.sololearn.com/en/certificates/CC-7KV8JGHJ",
+      topics: ["HTML", "Struktur Halaman", "Tautan & Gambar", "SoloLearn"],
+      summary:
+        "Sertifikat ini saya peroleh setelah menyelesaikan kursus Introduction to HTML di SoloLearn. Melalui kursus ini, saya belajar dasar-dasar HTML untuk membuat struktur halaman website, seperti judul, paragraf, gambar, dan tautan. Kursus ini menambah pengetahuan dan keterampilan saya di bidang Rekayasa Perangkat Lunak (RPL).",
     },
     {
       id: "online-3",
-      slot: "Sertifikat Online 03 · Keterampilan Digital",
-      title: "Belum Diisi — Sertifikat Pendukung RPL",
-      issuer: "Contoh: Google Skillshop / freeCodeCamp / Program Pelatihan",
-      date: "Menunggu penyelesaian kursus",
-      credentialId: "ID / Tautan verifikasi menyusul",
-      verifyUrl: "",
-      note: "Pastikan nama di sertifikat sesuai dan tautan verifikasi dapat dibuka dari akun lain.",
+      type: "Sertifikat Online",
+      slot: "Sertifikat Online 03 · SoloLearn",
+      title: "Sertifikat Introduction to JavaScript",
+      issuer: "SoloLearn",
+      date: "2 Desember 2026",
+      credentialId: "CC-F9CN2WHE",
+      image: "sertifikat-js.jpg",
+      imageAlt:
+        "Sertifikat Introduction to JavaScript dari SoloLearn atas nama Silvia Nur Jannah dengan ID CC-F9CN2WHE",
+      verifyUrl: "https://www.sololearn.com/en/certificates/CC-F9CN2WHE",
+      topics: ["JavaScript", "Website Interaktif", "Pemrograman RPL", "SoloLearn"],
+      summary:
+        "Sertifikat ini merupakan bukti bahwa saya telah menyelesaikan kursus Introduction to JavaScript melalui platform SoloLearn pada tanggal 2 Desember 2026. Dalam kursus ini, saya mempelajari dasar-dasar bahasa pemrograman JavaScript yang digunakan untuk membuat website lebih interaktif. Sertifikat ini menjadi salah satu pengalaman belajar saya dalam mengembangkan kemampuan di bidang pemrograman, khususnya jurusan Rekayasa Perangkat Lunak (RPL).",
     },
   ],
 };
@@ -657,29 +680,49 @@ function initCertificates(openModalCallback) {
   });
 }
 
-function initOnlineCertificates() {
+function initOnlineCertificates(openModalCallback) {
   const grid = document.getElementById("online-certs-grid");
   if (!grid) return;
 
+  const items = PORTFOLIO_CONFIG.onlineCertificates;
   grid.innerHTML = "";
-  PORTFOLIO_CONFIG.onlineCertificates.forEach((cert) => {
+
+  items.forEach((cert, idx) => {
     const card = document.createElement("article");
     card.className = "glass-card online-cert-card";
+    const certMedia = cert.image
+      ? `<div class="cert-thumb cert-thumb-contain"><img src="${escapeHtml(encodeURI(cert.image))}" alt="${escapeHtml(cert.imageAlt || cert.title)}" loading="lazy" /></div>`
+      : "";
     const verifyHtml = cert.verifyUrl
-      ? `<a class="btn btn-primary btn-sm" href="${escapeHtml(cert.verifyUrl)}" target="_blank" rel="noopener noreferrer">Verifikasi Sertifikat ↗</a>`
+      ? `<a class="btn btn-primary btn-sm" href="${escapeHtml(cert.verifyUrl)}" target="_blank" rel="noopener noreferrer">Verifikasi ↗</a>`
       : `<span class="soft-pill soft-pill-outline">Siap diisi tautan verifikasi</span>`;
 
     card.innerHTML = `
-      <span class="soft-pill">${escapeHtml(cert.slot)}</span>
+      ${certMedia}
+      <div class="cert-head">
+        <span class="cert-type-badge">${escapeHtml(cert.issuer)}</span>
+        <span class="cert-date">${escapeHtml(cert.date)}</span>
+      </div>
       <h3 class="cert-title">${escapeHtml(cert.title)}</h3>
       <div class="online-cert-meta">
-        <span><strong>Penyelenggara:</strong> ${escapeHtml(cert.issuer)}</span>
-        <span><strong>Tanggal:</strong> ${escapeHtml(cert.date)}</span>
+        <span><strong>Platform:</strong> ${escapeHtml(cert.issuer)}</span>
+        <span><strong>Tanggal Terbit:</strong> ${escapeHtml(cert.date)}</span>
         <span><strong>ID Kredensial:</strong> ${escapeHtml(cert.credentialId)}</span>
       </div>
-      <p class="cert-summary">${escapeHtml(cert.note)}</p>
-      <div>${verifyHtml}</div>
+      <p class="cert-summary">${escapeHtml(cert.summary || cert.note || "")}</p>
+      <div class="cert-actions">
+        <button class="btn btn-soft btn-sm" type="button" data-open-online-cert="${escapeHtml(cert.id)}">
+          Lihat Detail
+        </button>
+        ${verifyHtml}
+      </div>
     `;
+
+    card.querySelector("[data-open-online-cert]")?.addEventListener("click", () => {
+      if (typeof openModalCallback === "function") {
+        openModalCallback(items, idx, "certificate");
+      }
+    });
 
     grid.appendChild(card);
   });
@@ -1068,7 +1111,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initFeaturedProjects(openModal);
   initProjects(openModal);
   initCertificates(openModal);
-  initOnlineCertificates();
+  initOnlineCertificates(openModal);
   initSocials();
   initContactForm();
   initBackToTop();

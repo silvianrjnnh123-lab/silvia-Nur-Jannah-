@@ -10,12 +10,12 @@ Website portofolio pribadi multi-halaman untuk **Project Sumatif Akhir Semester 
 
 ## Daftar Halaman (6 Halaman)
 
-1. `index.html` — **Beranda**: Sapaan, peran & sekolah (`X RPL · SMK Krian 1 Sidoarjo`), jam WIB langsung, foto profil, ringkasan statistik, navigasi ringkas halaman, dan cuplikan proyek pilihan.
-2. `tentang.html` — **Tentang Saya**: Profil singkat, biodata, nilai kerja, dan **5 keahlian inti** (`HTML & CSS`, `JavaScript`, `Python`, `UI/UX Interface`, `Desain Grafis / Adobe Illustrator`).
+1. `index.html` — **Beranda**: Sapaan, peran & sekolah (`X RPL · SMK Krian 1 Sidoarjo`), jam WIB langsung, foto profil, ringkasan statistik, tautan CV (PDF), navigasi ringkas halaman, dan cuplikan proyek pilihan.
+2. `tentang.html` — **Tentang Saya**: Profil singkat, biodata & lokasi (`Cangkring Turi RT1/RW2, Kec. Prambon, Kab. Sidoarjo`), tautan lihat & unduh CV (`CV-Silvia-Nur-Jannah.pdf`), nilai kerja, dan **5 keahlian inti** (`HTML & CSS`, `JavaScript`, `Python`, `UI/UX Interface`, `Desain Grafis / Adobe Illustrator`).
 3. `pendidikan.html` — **Pendidikan**: **Riwayat Pendidikan** lengkap mulai dari `SDN Cangkring Turi`, `SMPN 1 Wonoayu`, hingga `SMK Krian 1 Sidoarjo` (kelas `XRPL 1`, jurusan Rekayasa Perangkat Lunak).
 4. `proyek.html` — **Proyek**: Galeri 4 proyek karya (2 proyek Desain KKD di Adobe Illustrator + 2 proyek Python di Google Colab) dengan filter kategori, pencarian, mode grid/daftar, dan modal pratinjau penuh.
-5. `sertifikat.html` — **Sertifikat & Pencapaian**: 2 piagam penghargaan resmi + 3 slot terstruktur untuk sertifikat online terverifikasi.
-6. `kontak.html` — **Kontak**: Alamat email (`silvianrjnnh123@gmail.com`) dengan salin cepat, tautan media sosial (Instagram, TikTok, Email, GitHub, slot LinkedIn), dan formulir kontak dengan validasi per kolom serta simpan draf `localStorage`.
+5. `sertifikat.html` — **Sertifikat & Pencapaian**: 3 sertifikat online SoloLearn terverifikasi (`Introduction to CSS`, `Introduction to HTML`, `Introduction to JavaScript`) + 2 piagam penghargaan resmi dengan modal pratinjau penuh.
+6. `kontak.html` — **Kontak**: Alamat email (`silvianrjnnh123@gmail.com`) dengan salin cepat, tautan CV (PDF) & media sosial (Instagram, TikTok, Email, GitHub, slot LinkedIn), serta formulir kontak dengan validasi per kolom dan simpan draf `localStorage`.
 
 ## Fitur Teknis
 
