@@ -41,7 +41,7 @@ const PORTFOLIO_CONFIG = {
       category: "Desain",
       status: "Tugas KKD · Illustrator",
       year: "2026",
-      image: "WhatsApp Image 2026-12-01 at 21.41.33 (2).jpeg",
+      image: "IMG-20261201-WA0158(1).jpg",
       imageAlt: "Desain kemasan makanan bertema Good Food di Adobe Illustrator untuk tugas KKD",
       summary:
         "Tugas KKD pembuatan desain kemasan makanan bertema Good Food menggunakan Adobe Illustrator dengan tata letak, tipografi, dan palet warna terarah.",
