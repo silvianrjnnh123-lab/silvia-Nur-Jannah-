@@ -61,7 +61,7 @@ const PORTFOLIO_CONFIG = {
       category: "Desain",
       status: "Tugas KKD · Illustrator",
       year: "2026",
-      image: "WhatsApp Image 2026-12-01 at 21.41.33 (1).jpeg",
+      image: "IMG-20261201-WA0159(1).jpg",
       imageAlt: "Desain logo Bara Api Pure Carbon menggunakan Adobe Illustrator untuk tugas KKD",
       summary:
         "Tugas KKD pembuatan desain logo Bara Api (Pure Carbon) yang memadukan tipografi dan ilustrasi api di Adobe Illustrator.",
