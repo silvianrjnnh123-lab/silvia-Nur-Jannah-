@@ -1,0 +1,482 @@
+Conversation Log
+sebentar ini push nya bagaimana? masa harus jadi kontributorna dulu? untuk bisa merubah isinya langsung
+
+Tidak perlu menjadi kontributor untuk meng-push ke https://github.com/rfrfrfrdafa-oss/silvia-Nur-Jannah-.
+
+Berikut penjelasannya agar tidak bingung:
+
+1. Hak Akses Push & Perbedaan Repo Fork vs Repo Asli
+Ke rfrfrfrdafa-oss/silvia-Nur-Jannah- (repo Anda sendiri): Hasil pemeriksaan gh auth status & API GitHub memastikan Anda login sebagai rfrfrfrdafa-oss dan memiliki izin penuh (admin: true, push: true). Tiga commit sebelumnya (30b71e4, c9a81e2, 6c6d07b) juga sudah masuk langsung ke repo ini tanpa perlu izin tambahan.
+Ke silvianrjnnh123-lab/silvia-Nur-Jannah- (repo asli milik Silvia): Karena repo Anda berstatus fork dari akun silvianrjnnh123-lab:
+Untuk mengubah langsung (git push) ke repo milik silvianrjnnh123-lab, barulah akun rfrfrfrdafa-oss harus ditambahkan sebagai Collaborator oleh pemiliknya (atau Silvia melakukan push langsung memakai akun GitHub-nya sendiri).
+Tanpa jadi Collaborator, perubahan didorong ke repo fork Anda dulu, lalu dikirim via Pull Request (PR) agar di-merge oleh pemilik repo asli.
+(Catatan untuk penilaian SAS di PDF: setiap siswa nantinya perlu menggunakan repositori/commit atas akun pribadinya sendiri.)
+2. Kenapa git push origin main Gagal Barusan?
+
+Error terakhir: schannel: the revocation status is unknown
+
+Ini bukan masalah izin atau kontributor, melainkan kegagalan pemeriksaan status pencabutan sertifikat TLS pada pustaka Windows Schannel yang dipakai git (biasanya terjadi bila koneksi ke server CRL terputus/terblokir atau jam/tanggal sistem Windows tidak sinkron dengan waktu sertifikat sekarang).
+
+Langkah yang Bisa Dilakukan
+Pastikan tanggal & jam Windows sinkron serta koneksi internet stabil, lalu jalankan ulang di terminal folder silvia:
+powershell
+git push origin main
+(Commit lokal 5e114cd sudah tersimpan di branch main, jadi tinggal di-push.)
+Kalau yang ingin diperbarui adalah repo asli milik Silvia (silvianrjnnh123-lab/silvia-Nur-Jannah-), bisa lewat salah satu cara ini:
+Minta Silvia login akun GitHub-nya lalu menambahkan akun rfrfrfrdafa-oss di Settings → Collaborators, atau
+Push dulu ke rfrfrfrdafa-oss/silvia-Nur-Jannah-, lalu klik Contribute → Open pull request di halaman GitHub ke repo silvianrjnnh123-lab/silvia-Nur-Jannah-, atau
+Clone/push langsung menggunakan akun GitHub Silvia (silvianrjnnh123-lab).
+coba push lagi sekarang
+beri saya semua kode nya secara mentah tanpa tambahan nama dari fork saya, sesuaikan dengan dengan gambar
+
+Semua kode bersih sudah disesuaikan persis dengan file pada tangkapan layar repositori silvianrjnnh123-lab/silvia-Nur-Jannah- dan tanpa ada nama/tautan fork rfrfrfrdafa-oss sedikit pun.
+
+Pemetaan Gambar yang Sudah Disamakan
+IMG-20261201-WA0166.jpg → Foto Profil Silvia Nur Jannah
+IMG-20261201-WA0158(1).jpg → Proyek 1 (Desain Kemasan Makanan – Tugas KKD)
+IMG-20261201-WA0159(1).jpg → Proyek 2 (Desain Logo Bara Api – Tugas KKD)
+IMG-20261201-WA0157(1).jpg → Proyek 3 (Proyek Python – Sistem Pemesanan Makanan (Tugas PT))
+p1.png → Proyek 4 (Latihan Python – Logika Percabangan (if / elif / else))
+IMG-20261201-WA0154.jpg → Piagam 1 (Juara 1 Pencak Silat Seni Kosong An)
+IMG-20261201-WA0156.jpg → Piagam 2 (Juara 3 Lari 800 Meter Putri)
+Semua File Lengkap Siap Upload
+
+Karena total 9 file kode sekitar 5.089 baris (~160 KB) (jika ditempel semua dalam 1 balasan chat pasti akan terpotong di tengah), seluruh file mentah yang sudah bersih tersimpan lengkap dan tervalidasi (0 kata fork/WhatsApp, sintaks JS valid) di folder silvia-github-ready:
+
+favicon.svg
+index.html
+tentang.html
+proyek.html
+sertifikat.html
+kontak.html
+style.css
+script.js
+README.md
+Dokumen SAS di docs/: dokumen-perancangan.md, laporan-pengujian.md, catatan-keputusan-desain.md
+
+Anda bisa langsung membuka silvianrjnnh123-lab/silvia-Nur-Jannah- di GitHub → Add file → Upload files → tarik seluruh isi folder silvia-github-ready (kecuali gambar karena gambarnya sudah ada di repo tersebut).
+
+Kode Mentah — Batch 1 (favicon.svg, README.md, index.html)
+1. favicon.svg
+svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="favGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9D174D" />
+      <stop offset="1" stop-color="#DB2777" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#favGrad)" />
+  <path
+    d="M32 13L36.2 26.8L50 31L36.2 35.2L32 49L27.8 35.2L14 31L27.8 26.8L32 13Z"
+    fill="#FFF9FB"
+  />
+  <circle cx="48" cy="46" r="4" fill="#F9A8D4" />
+</svg>
+2. README.md
+markdown
+Portofolio Pribadi — Silvia Nur Jannah (X RPL)
+
+Website portofolio pribadi multi-halaman untuk Project Sumatif Akhir Semester Ganjil mata pelajaran Pemrograman Perangkat Lunak dan Gim (PPLG), kelas X RPL — SMK Krian 1 Sidoarjo.
+
+Tautan Penting
+Repositori GitHub: https://github.com/silvianrjnnh123-lab/silvia-Nur-Jannah-
+Website Publik (GitHub Pages): (Aktifkan GitHub Pages di Settings → Pages, lalu isi https://silvianrjnnh123-lab.github.io/silvia-Nur-Jannah-/)
+Profil LinkedIn: (Isi setelah akun LinkedIn publik selesai dibuat & ditautkan di script.js)
+Daftar Halaman (5 Halaman)
+index.html — Beranda: Sapaan, peran & sekolah (X RPL · SMK Krian 1 Sidoarjo), jam WIB langsung, foto profil, ringkasan statistik, navigasi ringkas 5 halaman, dan cuplikan proyek pilihan.
+tentang.html — Tentang Saya: Profil singkat, nilai kerja, ringkasan pendidikan, dan 5 keahlian inti (HTML & CSS, JavaScript, Python, UI/UX Interface, Desain Grafis / Adobe Illustrator).
+proyek.html — Proyek: Galeri 4 proyek karya (2 proyek Desain KKD di Adobe Illustrator + 2 proyek Python di Google Colab) dengan filter kategori, pencarian, mode grid/daftar, dan modal pratinjau penuh.
+sertifikat.html — Sertifikat & Pencapaian: 2 piagam penghargaan resmi + 3 slot terstruktur untuk sertifikat online terverifikasi.
+kontak.html — Kontak: Alamat email (silvianrjnnh123@gmail.com) dengan salin cepat, tautan media sosial (Instagram, TikTok, Email, GitHub, slot LinkedIn), dan formulir kontak dengan validasi per kolom serta simpan draf localStorage.
+Fitur Teknis
+HTML Semantik & Aksesibilitas: <header>, <nav>, <main>, <section>, <footer>, skip-link, urutan heading konsisten, seluruh gambar memakai alt, navigasi papan ketik penuh, dan kontras teks >= 4,5:1.
+Pengalih Mode Terang / Gelap: Tersimpan otomatis di localStorage (silvia_theme_mode) dan tetap sinkron di seluruh 5 halaman.
+Tata Letak Responsif (360 px – 1440 px): CSS Custom Properties, Flexbox, CSS Grid, serta animasi scroll reveal yang menghormati prefers-reduced-motion.
+SEO & Metadata: Favicon SVG (favicon.svg), meta deskripsi unik per halaman, dan tag Open Graph (og:*).
+Dokumen Pendukung SAS
+Dokumen Perancangan (Moodboard, Sitemap, Wireframe, Style Guide)
+Laporan Pengujian (12 Kasus Uji, Responsif, Lighthouse, Uji Coba 3 Orang)
+Catatan Keputusan Desain & Panduan Demo 7 Menit
+Sumber & Lisensi Aset
+Aset	Sumber	Lisensi / Kepemilikan
+Font Playfair Display, Plus Jakarta Sans, Poppins	Google Fonts	SIL Open Font License (OFL)
+Favicon (favicon.svg) & seluruh ikon antarmuka	Dibuat khusus (SVG inline)	Karya orisinal untuk proyek ini
+Foto profil, 4 gambar proyek, & 2 foto piagam	Dokumentasi pribadi siswa	Milik Silvia Nur Jannah
+3. index.html
+html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portofolio pribadi Silvia Nur Jannah — Siswa X RPL SMK Krian 1 Sidoarjo yang berfokus pada pengembangan web modern, Python dasar, dan desain antarmuka."
+  />
+  <meta property="og:title" content="Beranda — Silvia Nur Jannah | Portofolio X RPL" />
+  <meta
+    property="og:description"
+    content="Website portofolio resmi Silvia Nur Jannah (X RPL SMK Krian 1 Sidoarjo) menampilkan profil, 5 keahlian, 4 proyek karya, sertifikat, dan kontak."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:image" content="IMG-20261201-WA0166.jpg" />
+  <title>Beranda — Silvia Nur Jannah | Portofolio X RPL</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("silvia_theme_mode");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (saved === "dark" || (!saved && prefersDark)) {
+          document.documentElement.dataset.theme = "dark";
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-canvas" aria-hidden="true">
+    <span class="ambient-blob blob-1"></span>
+    <span class="ambient-blob blob-2"></span>
+    <span class="ambient-blob blob-3"></span>
+    <svg class="sparkle sparkle-1" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 1.5L14.4 9.6L22.5 12L14.4 14.4L12 22.5L9.6 14.4L1.5 12L9.6 9.6L12 1.5Z" />
+    </svg>
+    <svg class="sparkle sparkle-2" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 2L13.9 10.1L22 12L13.9 13.9L12 22L10.1 13.9L2 12L10.1 10.1L12 2Z" />
+    </svg>
+    <svg class="sparkle sparkle-3" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 2L13.9 10.1L22 12L13.9 13.9L12 22L10.1 13.9L2 12L10.1 10.1L12 2Z" />
+    </svg>
+  </div>
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Silvia Nur Jannah — Beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect width="36" height="36" rx="12" fill="url(#brandGradHome)" />
+            <path
+              d="M18 7.5L19.9 13.3L25.7 15.2L19.9 17.1L18 22.9L16.1 17.1L10.3 15.2L16.1 13.3L18 7.5Z"
+              fill="#FFF9FB"
+              opacity="0.94"
+            />
+            <circle cx="26.5" cy="25" r="2.2" fill="#FFF9FB" opacity="0.8" />
+            <defs>
+              <linearGradient id="brandGradHome" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#9D174D" />
+                <stop offset="1" stop-color="#DB2777" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Silvia Nur Jannah</span>
+          <span class="brand-role">X RPL · SMK Krian 1 Sidoarjo</span>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a class="nav-link active" href="index.html" aria-current="page">Beranda</a>
+        <a class="nav-link" href="tentang.html">Tentang Saya</a>
+        <a class="nav-link" href="proyek.html">Proyek</a>
+        <a class="nav-link" href="sertifikat.html">Sertifikat</a>
+        <a class="nav-link" href="kontak.html">Kontak</a>
+      </nav>
+      <div class="header-actions">
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Ubah ke mode gelap"
+          aria-pressed="false"
+          title="Ubah tema terang atau gelap"
+        >
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M20.2 14.5A8.5 8.5 0 0 1 9.5 3.8a8.5 8.5 0 1 0 10.7 10.7Z"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.8" />
+            <path
+              d="M12 2.5V5M12 19V21.5M4.9 4.9L6.7 6.7M17.3 17.3L19.1 19.1M2.5 12H5M19 12H21.5M4.9 19.1L6.7 17.3M17.3 6.7L19.1 4.9"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+          </svg>
+        </button>
+        <a class="btn btn-sm btn-primary header-cta" href="kontak.html">
+          <span>Hubungi</span>
+        </a>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Navigasi seluler">
+        <a class="mobile-link active" href="index.html" aria-current="page">Beranda</a>
+        <a class="mobile-link" href="tentang.html">Tentang Saya</a>
+        <a class="mobile-link" href="proyek.html">Proyek</a>
+        <a class="mobile-link" href="sertifikat.html">Sertifikat</a>
+        <a class="mobile-link" href="kontak.html">Kontak</a>
+        <a class="btn btn-primary mobile-drawer-cta" href="kontak.html">Kirim Pesan</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="hero-section section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Siswa X RPL · SMK Krian 1 Sidoarjo</span>
+            <span class="pill-divider" aria-hidden="true">•</span>
+            <span class="live-clock" id="live-clock">--.-- WIB</span>
+          </div>
+          <p class="hero-greeting">Halo, perkenalkan saya</p>
+          <h1 class="hero-title">Silvia Nur Jannah</h1>
+          <p class="hero-tagline">
+            Merancang halaman web yang terstruktur, lembut, &amp; ramah pengguna.
+          </p>
+          <div class="focus-strip" aria-live="polite">
+            <span class="focus-icon" aria-hidden="true">✦</span>
+            <span class="focus-label">Fokus saat ini:</span>
+            <span class="focus-text" id="focus-rotator">Pengembangan Antarmuka Web</span>
+          </div>
+          <p class="hero-description">
+            Pelajar jurusan Rekayasa Perangkat Lunak (X RPL) di SMK Krian 1 Sidoarjo yang berfokus
+            pada pengembangan aplikasi web responsif, logika pemrograman Python, dan desain grafis
+            serta antarmuka yang nyaman digunakan.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="proyek.html">
+              <span>Lihat Proyek</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path
+                  d="M4.5 10H15.5M15.5 10L10.75 5.25M15.5 10L10.75 14.75"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a class="btn btn-soft" href="kontak.html">
+              <span>Hubungi Saya</span>
+            </a>
+          </div>
+          <div class="hero-stats" aria-label="Ringkasan profil">
+            <div class="stat-card">
+              <strong class="stat-value">5</strong>
+              <span class="stat-label">Keahlian Inti</span>
+            </div>
+            <div class="stat-card">
+              <strong class="stat-value">4</strong>
+              <span class="stat-label">Proyek Karya</span>
+            </div>
+            <div class="stat-card">
+              <strong class="stat-value">2</strong>
+              <span class="stat-label">Piagam Prestasi</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="portrait-card">
+            <div class="portrait-ribbon" aria-hidden="true">
+              <span>✦ Portfolio Edition</span>
+            </div>
+            <div class="portrait-frame">
+              <img
+                src="IMG-20261201-WA0166.jpg"
+                alt="Foto profil Silvia Nur Jannah, siswa X RPL SMK Krian 1 Sidoarjo"
+                class="portrait-photo"
+              />
+            </div>
+            <div class="portrait-meta">
+              <div>
+                <p class="portrait-name"><strong>Silvia Nur Jannah</strong></p>
+                <p class="portrait-role">X RPL · Web &amp; UI/UX Enthusiast</p>
+              </div>
+              <span class="portrait-badge">SMK Krian 1</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section section-tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Eksplorasi Portofolio</span>
+          <h2 class="section-title">Jelajahi Setiap Halaman</h2>
+          <p class="section-subtitle">
+            Portofolio ini disusun dalam 5 halaman terstruktur agar profil, karya, pencapaian, dan
+            kontak mudah diakses.
+          </p>
+        </div>
+        <div class="overview-grid">
+          <article class="glass-card overview-card reveal">
+            <span class="overview-number">01 · Tentang Saya</span>
+            <h3>Profil &amp; 5 Keahlian</h3>
+            <p>
+              Mengenal latar belakang siswa X RPL SMK Krian 1 Sidoarjo beserta keahlian HTML, CSS,
+              JS, Python, UI/UX, dan Illustrator.
+            </p>
+            <a class="overview-link" href="tentang.html">Buka Tentang Saya →</a>
+          </article>
+          <article class="glass-card overview-card reveal">
+            <span class="overview-number">02 · Proyek</span>
+            <h3>4 Karya &amp; Latihan</h3>
+            <p>
+              Galeri proyek tugas KKD desain kemasan dan logo serta tugas pemrograman Python di
+              Google Colab lengkap dengan filter.
+            </p>
+            <a class="overview-link" href="proyek.html">Lihat Semua Proyek →</a>
+          </article>
+          <article class="glass-card overview-card reveal">
+            <span class="overview-number">03 · Sertifikat</span>
+            <h3>Piagam &amp; Sertifikasi</h3>
+            <p>
+              Dokumentasi 2 piagam penghargaan resmi beserta daftar pengumpulan sertifikat online
+              kompetensi RPL.
+            </p>
+            <a class="overview-link" href="sertifikat.html">Lihat Sertifikat →</a>
+          </article>
+          <article class="glass-card overview-card reveal">
+            <span class="overview-number">04 · Kontak</span>
+            <h3>Pesan &amp; Tautan</h3>
+            <p>
+              Formulir kontak dengan validasi langsung, salin email resmi, dan akses akun Instagram,
+              TikTok, GitHub, serta LinkedIn.
+            </p>
+            <a class="overview-link" href="kontak.html">Hubungi Silvia →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Sorotan Karya</span>
+          <h2 class="section-title">Proyek Pilihan</h2>
+          <p class="section-subtitle">
+            Cuplikan dua karya terbaru dari halaman Proyek. Klik Lihat Detail untuk membuka
+            pratinjau penuh.
+          </p>
+        </div>
+        <div class="projects-grid" id="featured-projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Silvia Nur Jannah</strong>
+        <p>Portofolio Siswa X RPL · SMK Krian 1 Sidoarjo.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navigasi footer">
+        <a href="index.html" aria-current="page">Beranda</a>
+        <a href="tentang.html">Tentang Saya</a>
+        <a href="proyek.html">Proyek</a>
+        <a href="sertifikat.html">Sertifikat</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+      <div class="footer-copy">
+        <span>&copy; <span id="footer-year">2026</span> Silvia Nur Jannah</span>
+        <span class="footer-license">Font: Google Fonts (SIL OFL) · Ikon: SVG Kustom</span>
+      </div>
+    </div>
+  </footer>
+  <div class="modal-backdrop" id="detail-modal" hidden aria-hidden="true">
+    <div class="modal-dialog glass-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <div>
+          <span class="soft-pill" id="modal-eyebrow">Detail</span>
+          <h2 id="modal-title">Judul</h2>
+        </div>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Tutup jendela detail">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-foot">
+        <button class="btn btn-soft btn-sm" id="modal-prev" type="button">← Sebelumnya</button>
+        <button class="btn btn-soft btn-sm" id="modal-next" type="button">Berikutnya →</button>
+      </div>
+    </div>
+  </div>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Kembali ke atas" title="Kembali ke atas">
+    <svg class="progress-ring" viewBox="0 0 44 44" aria-hidden="true">
+      <circle class="progress-track" cx="22" cy="22" r="19" />
+      <circle class="progress-bar" id="scroll-progress-circle" cx="22" cy="22" r="19" />
+    </svg>
+    <svg class="arrow-up" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <path d="M10 15V5M10 5L5.5 9.5M10 5L14.5 9.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+Jika Anda ingin saya kirimkan kode mentah berikutnya langsung di chat (selain membukanya dari folder silvia-github-ready), cukup balas lanjut batch 2 (untuk tentang.html, proyek.html, sertifikat.html, kontak.html) dan setelah itu lanjut batch 3 (untuk style.css dan script.js).
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Hubungi Silvia Nur Jannah melalui formulir kontak resmi, email, GitHub, Instagram, TikTok, dan tautan LinkedIn."
+  />
+  <meta property="og:title" content="Kontak — Silvia Nur Jannah | Portofolio X RPL" />
+  <meta
+    property="og:description"
+    content="Saluran komunikasi resmi dan formulir pesan Silvia Nur Jannah (X RPL SMK Krian 1 Sidoarjo)."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:image" content="IMG-20261201-WA0166.jpg" />
+  <title>Kontak — Silvia Nur Jannah | Portofolio X RPL</title>
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("silvia_theme_mode");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (saved === "dark" || (!saved && prefersDark)) {
