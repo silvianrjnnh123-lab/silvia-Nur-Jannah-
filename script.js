@@ -81,7 +81,7 @@ const PORTFOLIO_CONFIG = {
       category: "Python",
       status: "Tugas PT · Google Colab",
       year: "2026",
-      image: "WhatsApp Image 2026-12-01 at 21.41.33.jpeg",
+      image: "IMG-20261201-WA0157(1).jpg",
       imageAlt: "Program Python sistem pemesanan makanan di Google Colab untuk tugas PT",
       summary:
         "Tugas PT pembuatan program pemesanan makanan berbahasa Python di Google Colab yang menghitung total bayar dan menampilkan struk otomatis.",
@@ -127,7 +127,7 @@ const PORTFOLIO_CONFIG = {
       issuer: "Pemprov Jawa Timur · Dinas Pemuda dan Olahraga",
       date: "23 Juli 2023",
       credentialId: "Kejuaraan Pencak Silat Open \"Piala Bupati Sidoarjo\" 2023",
-      image: "WhatsApp Image 2026-12-01 at 21.18.35.jpeg",
+      image: "IMG-20261201-WA0154.jpg",
       imageAlt: "Piagam Penghargaan Juara 1 Pencak Silat Seni Kosong An Piala Bupati Sidoarjo Tahun 2023 atas nama Silvia Nur Jannah",
       summary:
         "Piagam Penghargaan atas prestasi sebagai Juara 1 Pencak Silat Seni Kosong An dalam Kejuaraan Pencak Silat Open \"Piala Bupati Sidoarjo\" Tahun 2023, ditandatangani oleh Gubernur Jawa Timur Khofifah Indar Parawansa.",
@@ -141,7 +141,7 @@ const PORTFOLIO_CONFIG = {
       issuer: "Panitia HUT RI ke-77 Kecamatan Prambon, Sidoarjo",
       date: "18 Agustus 2022",
       credentialId: "Lomba Olahraga & Seni Tingkat SD/MI se-Kecamatan Prambon",
-      image: "WhatsApp Image 2026-12-01 at 21.18.56.jpeg",
+      image: "IMG-20261201-WA0156.jpg",
       imageAlt: "Piagam Penghargaan Juara 3 Lari 800 Meter Putri HUT RI ke-77 Kecamatan Prambon atas nama Silvia Nur Jannah",
       summary:
         "Piagam Penghargaan sebagai Juara 3 Lari 800 Meter Putri pada Lomba Olahraga dan Seni Tingkat SD/MI se-Kecamatan Prambon dalam rangka peringatan HUT Kemerdekaan RI ke-77 (9–18 Agustus 2022), asal sekolah SDN Cangkringturi.",
